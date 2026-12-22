@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendário | Blood of My Blood</title>
+  <meta name="description" content="Calendário oficial do servidor — 1 dia OFF = 10 dias ON, exceto em tramas e eventos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Neve caindo (canvas) -->
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <!-- Camada parallax com flocos/ornamentos -->
+  <div class="parallax-layer" id="parallaxLayer" aria-hidden="true">
+    <span class="floating fl-1">❄</span>
+    <span class="floating fl-2">✧</span>
+    <span class="floating fl-3">❅</span>
+    <span class="floating fl-4">✦</span>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="#top" class="brand">
+      <span class="brand-main">BLOOD</span>
+      <span class="brand-sub">of My Blood</span>
+    </a>
+    <div class="nav-links">
+      <a href="#calendario">Calendário</a>
+      <a href="#regras">Regras</a>
+      <a href="#lore">Lore</a>
+      <a href="#inverno">Inverno</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="hero-bg" style="background-image:url('IMG_20261222_162813.jpg')"></div>
+    <div class="hero-content reveal">
+      <p class="eyebrow">ANO 130 D.C. · WESTEROS</p>
+      <h1 class="title-3d" data-text="CALENDÁRIO">CALENDÁRIO</h1>
+      <h2 class="subtitle-3d" data-text="BLOOD OF MY BLOOD">BLOOD OF MY BLOOD</h2>
+      <p class="hero-quote">“Das cinzas da guerra, nasceu uma nova era.”</p>
+      <div class="hero-actions">
+        <a href="#calendario" class="btn-gold">Ver Calendário</a>
+        <a href="#lore" class="btn-ghost">Ler a Lore</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Desça</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- REGRA DO CALENDÁRIO -->
+  <section class="section" id="regras">
+    <div class="section-head reveal">
+      <span class="kicker">Como Funciona</span>
+      <h2 class="section-title-3d" data-text="REGRA DO TEMPO">REGRA DO TEMPO</h2>
+    </div>
+    <div class="regra-box reveal">
+      <div class="regra-destaque">
+        <span class="regra-num">1</span>
+        <span class="regra-txt">dia <strong>OFF</strong></span>
+        <span class="regra-igual">=</span>
+        <span class="regra-num">10</span>
+        <span class="regra-txt">dias <strong>ON</strong></span>
+      </div>
+      <p class="regra-obs">⚠️ Exceto durante <strong>tramas</strong> e <strong>eventos</strong>, que seguem contagem própria.</p>
+    </div>
+  </section>
+
+  <!-- CALENDÁRIO -->
+  <section class="section" id="calendario">
+    <div class="section-head reveal">
+      <span class="kicker">130 D.C.</span>
+      <h2 class="section-title-3d" data-text="CALENDÁRIO">CALENDÁRIO</h2>
+    </div>
+
+    <div class="cal-grid">
+      <article class="cal-card reveal" data-delay="80">
+        <div class="cal-day">Dia 1</div>
+        <div class="cal-status on">ON</div>
+        <p class="cal-desc">Início do ciclo. A corte retoma as atividades após o luto.</p>
+      </article>
+      <article class="cal-card reveal" data-delay="160">
+        <div class="cal-day">Dia 10</div>
+        <div class="cal-status off">OFF</div>
+        <p class="cal-desc">Descanso dos jogadores. Retorno em 10 dias ON.</p>
+      </article>
+      <article class="cal-card reveal" data-delay="240">
+        <div class="cal-day">Dia 20</div>
+        <div class="cal-status on">ON</div>
+        <p class="cal-desc">Trama principal em andamento — eventos podem alterar a contagem.</p>
+      </article>
+      <article class="cal-card reveal" data-delay="320">
+        <div class="cal-day">Dia 30</div>
+        <div class="cal-status off">OFF</div>
+        <p class="cal-desc">Fechamento do mês. Novo ciclo se inicia no dia seguinte.</p>
+      </article>
+    </div>
+
+    <p class="cal-obs reveal">
+      *Este calendário é uma base. A Staff pode adicionar tramas, eventos e feriados que alteram a contagem.
+    </p>
+  </section>
+
+  <!-- LORE -->
+  <section class="section" id="lore">
+    <div class="section-head reveal">
+      <span class="kicker">O Saque de Porto Real</span>
+      <h2 class="section-title-3d" data-text="O SAQUE DE PORTO REAL">O SAQUE DE PORTO REAL</h2>
+    </div>
+
+    <div class="lore-box reveal">
+      <p class="lore-lead">“Das cinzas da guerra, nasceu uma nova era.”</p>
+
+      <p>Porto Real jamais esqueceria aquele dia. Os céus, outrora testemunhas de juramentos e promessas, tornaram-se palco de uma carnificina que selaria o destino da Casa Targaryen. Rhaenyra voou sobre Syrax, acompanhada por Daemon, Maegor e Viserra, levando consigo não apenas a força de seus dragões, mas o peso de uma guerra que havia consumido irmãos, filhos e pais.</p>
+
+      <p>Acima da capital, as feras aladas chocaram-se em uma batalha que fez tremer as muralhas da cidade. Syrax prevaleceu sobre Dreamfyre, levando Helaena à morte; Caraxes encontrou Vhagar nos céus, e Daemon pôs fim à vida de Aemond; enquanto Vermithor, sob o comando de Maegor, derrotou Sunfyre e seu cavaleiro, Aegon II. Três vidas foram arrancadas dos céus naquele dia, três nomes foram acrescentados à longa lista de mortos da guerra. Ainda assim, os dragões sobreviveram, privados de seus cavaleiros, mas não de sua existência.</p>
+
+      <p>Enquanto o fogo ainda se dissipava sobre a cidade, Viserra garantiu que os portões da Fortaleza Vermelha fossem abertos, permitindo que Rhaenyra atravessasse suas portas e finalmente reivindicasse aquilo que acreditava ser seu por direito.</p>
+
+      <p>O Trono de Ferro recebeu sua rainha, embora não sem antes exigir mais sangue. Os últimos partidários da causa Verde foram executados, e os ecos de sua resistência foram silenciados pelas ordens da nova soberana. A guerra havia terminado, mas nenhuma vitória poderia devolver os mortos às suas famílias, apagar as cicatrizes deixadas nos sobreviventes ou fazer com que Westeros esquecesse o preço pago por aquela coroa.</p>
+    </div>
+  </section>
+
+  <!-- INVERNO -->
+  <section class="section" id="inverno">
+    <div class="section-head reveal">
+      <span class="kicker">O Inverno Está Chegando...</span>
+      <h2 class="section-title-3d" data-text="O INVERNO ESTÁ CHEGANDO">O INVERNO ESTÁ CHEGANDO</h2>
+    </div>
+
+    <div class="inverno-grid">
+      <div class="inverno-card reveal" data-delay="80">
+        <img src="IMG_20261222_162746.jpg" alt="Arte do Inverno">
+      </div>
+      <div class="inverno-texto reveal" data-delay="160">
+        <p class="lore-lead">“Uma nova vida floresce enquanto antigas sombras despertam.”</p>
+
+        <p>O tempo, em sua indiferença habitual, começou a cobrir as ruínas com novos dias. Porto Real voltou a conhecer a música, os salões tornaram a receber nobres e os estandartes Targaryen passaram a tremular sobre uma capital que, pouco a pouco, tentava esquecer o cheiro de fumaça e morte.</p>
+
+        <p>Maegor e Viserra uniram-se em matrimônio, selando diante dos deuses e dos homens uma aliança que agora também encontrava continuidade em seu filho, Baelor Velaryon, cujo nascimento já havia trazido alegria e esperança à família. E, em meio à prosperidade que parecia finalmente alcançar a corte, celebra-se a criança e o futuro que ela representa.</p>
+
+        <p>Taças são erguidas, sorrisos encontram espaço entre rostos outrora marcados pelo luto, e por alguns instantes parece possível acreditar que a família finalmente encontrou alguma paz; que os dragões poderão voltar a ser símbolos de grandeza, e não instrumentos de destruição; que os filhos não precisarão herdar as guerras de seus pais.</p>
+
+        <p>Entretanto, enquanto o Sul se entrega às celebrações, algo se move para além de suas fronteiras. Muito distante dos salões aquecidos da Fortaleza Vermelha, onde o vinho corre e a nobreza festeja, o Norte começa a dar sinais de que nem todos os horrores pertencem ao passado.</p>
+
+        <p>Há coisas que os homens enterraram antes mesmo de aprender a escrever sua própria história; coisas que não foram derrotadas, apenas esquecidas. Um mal antigo, adormecido por eras, começa lentamente a despertar nas terras onde o frio jamais abandona a terra. E, diante de sua aproximação, as disputas por coroas, os juramentos de lealdade e até mesmo o poder dos dragões podem revelar-se pequenos demais.</p>
+
+        <p>Westeros acredita ter sobrevivido à sua maior tragédia.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p class="footer-main">BLOOD OF MY BLOOD</p>
+    <p class="footer-sub">Ano 130 D.C. · Westeros · Sintonia Web</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
